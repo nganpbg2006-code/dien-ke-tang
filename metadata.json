@@ -1,0 +1,6 @@
+{
+  "name": "Điện Kế Tang 3D",
+  "description": "Mô hình 3D tương tác thiết bị thí nghiệm vật lí Điện Kế Tang (Đo thành phần nằm ngang của từ trường Trái Đất).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
